@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "08c75d53283854df",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70f552258101f5a9",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 465.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "f34ae018f12fa1f1",
+  "lastOpenFiles": [
+    "8. Pruebas_carga/3. qr_agetic",
+    "8. Pruebas_carga/1. cpt_agetic",
+    "8. Pruebas_carga/2. cpt_umsa",
+    "8. Pruebas_carga/5. facturacion",
+    "8. Pruebas_carga/4. qr_umsa",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa/umsa05 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa/umsa04 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa/umsa03 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa/umsa02 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa/umsa01 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa",
+    "SyncTrash/8. Pruebas_carga/qr_umsa/qr directo (UMSA-002) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_umsa/qr directo (UMSA-001) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_umsa/qr (UMSA-005) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_umsa/qr (UMSA-004) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_umsa/qr (UMSA-003) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_umsa",
+    "SyncTrash/8. Pruebas_carga/qr_agetic/qr directo (agetic-client23) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_agetic/qr directo (agetic-client21) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_agetic/qr  (agetic-client25) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_agetic/qr  (agetic-client24) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_agetic/qr  (agetic-client22) (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_agetic/agetic215 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_agetic/agetic214 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_agetic/agetic213 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_agetic/agetic212 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/cpt_agetic/agetic211 (trashed 2025-08-05 15-54-13).md",
+    "SyncTrash/8. Pruebas_carga/qr_agetic",
+    "SyncTrash/8. Pruebas_carga/cpt_agetic",
+    "SyncTrash/8. Pruebas_carga",
+    "SyncTrash/pruebas_carga/facturacion/01- Compra y venta (individual) (trashed 2025-08-05 14-15-43).md",
+    "SyncTrash/pruebas_carga/facturacion/50- Hospitales - Clínicas zona franca(individual) (trashed 2025-08-05 14-15-43).md",
+    "SyncTrash/pruebas_carga/facturacion/05 - Zona Franca (individual) (trashed 2025-08-05 14-15-43).md",
+    "SyncTrash/pruebas_carga/facturacion/29 - Ajuste - Nota de conciliación (ajuste sector 13) (trashed 2025-08-05 14-15-43).md",
+    "SyncTrash/pruebas_carga/facturacion/13- Servicios basicos (individual) (trashed 2025-08-05 14-15-43).md",
+    "SyncTrash/pruebas_carga/facturacion",
+    "images/Pasted image 20250805085647.png",
+    "images/Pasted image 20250805092351.png",
+    "images/Pasted image 20250805085307.png",
+    "Pasted image 20250805092351.png",
+    "images/Pasted image 20250804162545.png",
+    "images/Pasted image 20250805085254.png",
+    "Pasted image 20250805085647.png",
+    "Pasted image 20250805085307.png",
+    "Pasted image 20250805085254.png",
+    "images/Pasted image 20250804161937.png"
+  ]
+}

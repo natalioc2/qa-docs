@@ -1,0 +1,52 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": "#106100",
+    "recentlyUsedIcons": [
+      "LiFolder",
+      "LiImage"
+    ],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": false,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterEnabled": false,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false,
+    "useInternalPlugins": false
+  },
+  "images": "LiImage",
+  "1. Pagos QR": "LiFolder",
+  "2. Rediseño admin": "LiFolder",
+  "3. Módulo reportes": "LiFolder",
+  "4. N° comprobante QR": "LiFolder",
+  "5. Pruebas certificación": "LiFolder",
+  "6. Pruebas  Facturación": "LiFolder",
+  "7. Retrocompatibilidad de tokens": "LiFolder",
+  "pruebas_carga/cpt_agetic": "LiFolder",
+  "pruebas_carga/cpt_umsa": "LiFolder",
+  "pruebas_carga/qr_umsa": "LiFolder",
+  "pruebas_carga/qr_agetic": "LiFolder",
+  "8. Pruebas_carga": "LiFolder",
+  "8. Pruebas_carga/qr_agetic": "LiFolder",
+  "8. Pruebas_carga/qr_umsa": "LiFolder",
+  "8. Pruebas_carga/facturacion": "LiFolder",
+  "8. Pruebas_carga/1. cpt_agetic": "LiFolder",
+  "8. Pruebas_carga/2. cpt_umsa": "LiFolder"
+}

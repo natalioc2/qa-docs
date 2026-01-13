@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2af70ddfc1e1072a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb2458f384b23853",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "codigos qr (agetic)/qr  (agetic-client22).md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "qr  (agetic-client22)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 286.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "bb2458f384b23853",
+  "lastOpenFiles": [
+    "Sin nombre",
+    "SyncTrash/Sin título (trashed 2025-08-01 16-18-39).md",
+    "SyncTrash/agetic212 (trashed 2025-08-01 16-17-46).md",
+    "SyncTrash/agetic212 (trashed 2025-08-01 16-17-24).md",
+    "agetic212.md",
+    "Sin título.md",
+    "Codigo CPT Agetic",
+    "codigos qr (agetic)/qr  (agetic-client25).md",
+    "codigos qr (agetic)/qr  (agetic-client24).md",
+    "codigos qr (agetic)/qr  (agetic-client22).md",
+    "Codigos qr (umsa)/qr (UMSA-005).md",
+    "Codigos qr (umsa)/qr (UMSA-004).md",
+    "Codigos qr (umsa)/qr (UMSA-003).md",
+    "Codigos qr (umsa)/qr directo (UMSA-002).md",
+    "Codigos qr (umsa)/qr directo (UMSA-001).md",
+    "Codigos qr (umsa)",
+    "codigos qr (agetic)/qr directo (agetic-client23).md",
+    "codigos qr (agetic)/qr directo (agetic-client21).md",
+    "codigos qr (agetic)",
+    "2. Rediseño admin/ADM - 63 (v).md",
+    "2. Rediseño admin/ADM - 60 (v).md",
+    "2. Rediseño admin/ADM - 57  (v).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (v) (trashed 2025-07-30 11-14-08).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (v) (trashed 2025-07-30 11-13-59).md",
+    "2. Rediseño admin/ADM - 62.md",
+    "SyncTrash/2. Rediseño admin/ADM - 63 (X) (trashed 2025-07-30 10-17-00).md",
+    "SyncTrash/2. Rediseño admin/ADM - 63 (X) (trashed 2025-07-30 10-16-50).md",
+    "images/Pasted image 20250730101140.png",
+    "SyncTrash/2. Rediseño admin/ADM - 63 (X) (trashed 2025-07-30 10-11-58).md",
+    "SyncTrash/2. Rediseño admin/ADM - 63 (X) (trashed 2025-07-30 10-03-10).md",
+    "images/Pasted image 20250730082116.png",
+    "images/Pasted image 20250729161354.png",
+    "images/Pasted image 20250729161114.png",
+    "images/Pasted image 20250729161025.png",
+    "images/Pasted image 20250729160956.png",
+    "images/Pasted image 20250729160917.png",
+    "images/Pasted image 20250729150628.png",
+    "images/Pasted image 20250729150704.png",
+    "images/Pasted image 20250729150556.png",
+    "appearance.json",
+    "app.json",
+    "core-plugins.json",
+    "workspace.json",
+    "SyncTrash/7. Retrocompatibilidad de tokens",
+    "7. Retrocompatibilidad de tokens"
+  ]
+}

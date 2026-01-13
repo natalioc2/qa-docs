@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "0398e3e84b5806f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "231fb854b46e186a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. N° comprobante QR/HIS-06.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HIS-06"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 245.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "231fb854b46e186a",
+  "lastOpenFiles": [
+    "4. N° comprobante QR/HIS-05.md",
+    "4. N° comprobante QR/HIS-06.md",
+    "images/Pasted image 20250718152628.png",
+    "images/Pasted image 20250718152616.png",
+    "images/Pasted image 20250718151813.png",
+    "images/Pasted image 20250718151805.png",
+    "images/Pasted image 20250718151236.png",
+    "4. N° comprobante QR/HIS-01.md",
+    "4. N° comprobante QR/HIS-04.md",
+    "2. Rediseño admin/ADM - 55.md",
+    "1. Pagos QR/Historia 01.md",
+    "Pruebas  Facturación/50- Hospitales y clinicas zona franca.md",
+    "Pruebas  Facturación/36- Prevalorada si derecho a credito.md",
+    "Pruebas  Facturación/29- Nota de conciliacion (servicios basicos).md",
+    "Pruebas  Facturación/28- Comercial de exportacion de servicios individual.md",
+    "Pruebas  Facturación/24- Nota de Crédito debito   (Compra venta).md",
+    "Pruebas  Facturación/23- Prevaloradas individual.md",
+    "Pruebas  Facturación/17- Factura Hospitales individual.md",
+    "Pruebas  Facturación/13- Servicios Basicos individual.md",
+    "Pruebas  Facturación/11- Sectores educativos individual.md",
+    "Pruebas  Facturación/08- Tasa cero individual.md",
+    "Pruebas  Facturación/07- Seguridad alimentaria individual.md",
+    "Pruebas  Facturación/05- Zona Franca individual.md",
+    "Pruebas  Facturación/01- compra y venta contingencia.md",
+    "Pruebas  Facturación/01-compra venta individual.md",
+    "Pruebas  Facturación/01- compra y venta anulacion.md",
+    "Indice.md",
+    "Pruebas  Facturación/01-compra y venta multiple.md",
+    "Pruebas  Facturación/01- compra y venta reversion.md",
+    "images/Pasted image 20250717161639.png",
+    "images/Pasted image 20250717161622.png",
+    "images/Pasted image 20250717161610.png",
+    "images/Pasted image 20250717161542.png",
+    "images/Pasted image 20250717161518.png",
+    "4. N° comprobante QR/HIS-03.md",
+    "Pruebas  Facturación",
+    "4. N° comprobante QR",
+    "SyncTrash",
+    "2. Rediseño admin",
+    "3. Módulo reportes",
+    "1. Pagos QR",
+    "images",
+    "prueba"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "da37f3001e1779e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "002e6108d034dc6f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "8. Pruebas_carga/facturacion/01- Compra y venta (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01- Compra y venta (individual)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 473.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "f34ae018f12fa1f1",
+  "lastOpenFiles": [
+    "3. Módulo reportes/REP - 05.md",
+    "3. Módulo reportes/REP - 04.md",
+    "8. Pruebas_carga/facturacion/01- Compra y venta (individual).md",
+    "8. Pruebas_carga/facturacion/24 - Ajuste - Nota Crédito Débito (ajuste sector 1,11,17,23).md",
+    "8. Pruebas_carga/facturacion/11- Sectores eduacaticos (individual).md",
+    "8. Pruebas_carga/facturacion/13- Servicios basicos (individual).md",
+    "8. Pruebas_carga/facturacion/07 - Seguridad Alimentaria y abastecimiento (individual).md",
+    "8. Pruebas_carga/facturacion/23 - Prevaloradas (individual).md",
+    "8. Pruebas_carga/facturacion/29 - Ajuste - Nota de conciliación (ajuste sector 13).md",
+    "8. Pruebas_carga/facturacion/08 - Tasa cero (individual).md",
+    "8. Pruebas_carga/facturacion/36 - prevalorada sin credito (individual).md",
+    "8. Pruebas_carga/facturacion/17 - Hospitales (individual).md",
+    "8. Pruebas_carga/facturacion/05 - Zona Franca (individual).md",
+    "8. Pruebas_carga/facturacion/50- Hospitales - Clínicas zona franca(individual).md",
+    "8. Pruebas_carga/facturacion/28 - Comercial de exportacion de servicios (individual).md",
+    "8. Pruebas_carga/facturacion",
+    "3. Módulo reportes/REP - 03.md",
+    "2. Rediseño admin/ADM - 63 (v) (hydra's conflicted copy 2025-08-05).md",
+    "3. Módulo reportes/REP - 02.md",
+    "3. Módulo reportes/REP - 01.md",
+    "2. Rediseño admin/ADM - 54.md",
+    "2. Rediseño admin/ADM - 55.md",
+    "4. N° comprobante QR/HIS-01.md",
+    "Indice.md",
+    "SyncTrash/Pruebas_carga/Facturacion/50- Hospitales - Clínicas zona franca(individual) (trashed 2025-08-05 11-05-29).md",
+    "SyncTrash/Pruebas_carga/Facturacion/36 - prevalorada sin credito (individual) (trashed 2025-08-05 11-05-29).md",
+    "SyncTrash/Pruebas_carga/Facturacion/29 - Ajuste - Nota de conciliación (ajuste sector 13) (trashed 2025-08-05 11-05-29).md",
+    "SyncTrash/Pruebas_carga/Facturacion",
+    "pruebas_carga",
+    "images/Pasted image 20250805092351.png",
+    "images/Pasted image 20250805085647.png",
+    "images/Pasted image 20250805085307.png",
+    "images/Pasted image 20250805085254.png",
+    "SyncTrash/codigos qr (agetic)",
+    "SyncTrash/Codigo CPT (Agetic)",
+    "Pruebas_carga/Facturacion",
+    "8. Pruebas_carga/2. cpt_umsa",
+    "8. Pruebas_carga/1. cpt_agetic",
+    "8. Pruebas_carga/qr_umsa",
+    "8. Pruebas_carga/qr_agetic",
+    "images/Pasted image 20250804161937.png",
+    "images/Pasted image 20250804162545.png",
+    "images/Pasted image 20250804162000.png",
+    "Pasted image 20250804161937.png",
+    "images/Pasted image 20250730101140.png",
+    "images/Pasted image 20250730082116.png"
+  ]
+}

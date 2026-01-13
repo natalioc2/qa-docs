@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "ce65b65d568e40eb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "21f1664555237024",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2. Rediseño admin/ADM - 59 (no aplica).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ADM - 59 (no aplica)"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 238.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "21f1664555237024",
+  "lastOpenFiles": [
+    "Pasted image 20250729145140.png",
+    "Pasted image 20250729145054.png",
+    "SyncTrash/2. Rediseño admin/ADM - 61 (trashed 2025-07-29 14-49-27).md",
+    "Pasted image 20250729144852.png",
+    "SyncTrash/2. Rediseño admin/ADM - 61 (trashed 2025-07-29 14-49-12).md",
+    "Pasted image 20250729144805.png",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-48-22).md",
+    "Pasted image 20250729144736.png",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-47-55).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-47-45).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-47-02).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-46-49).md",
+    "2. Rediseño admin/ADM - 60.md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-46-14).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-45-39).md",
+    "SyncTrash/2. Rediseño admin/ADM - 60 (trashed 2025-07-29 14-45-24).md",
+    "SyncTrash/2. Rediseño admin/ADM - 54 (trashed 2025-07-29 14-34-50).md",
+    "SyncTrash/2. Rediseño admin/ADM - 54 (trashed 2025-07-29 14-33-46).md",
+    "SyncTrash/2. Rediseño admin/ADM - 54 (trashed 2025-07-29 14-33-25).md",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-33-13).md",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-33-00).md",
+    "SyncTrash/2. Rediseño admin/ADM - 54 (trashed 2025-07-29 14-32-44).md",
+    "Pasted image 20250729143158.png",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-32-15).md",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-31-26).md",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-31-14).md",
+    "Pasted image 20250729143057.png",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-30-59).md",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-29-51).md",
+    "Pasted image 20250729142917.png",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-29-36).md",
+    "SyncTrash/2. Rediseño admin/ADM - 55 (trashed 2025-07-29 14-29-14).md",
+    "2. Rediseño admin/ADM - 59 (no aplica).md",
+    "Pasted image 20250729142639.png",
+    "Pasted image 20250729142608.png",
+    "Pasted image 20250729142458.png",
+    "appearance.json",
+    "app.json",
+    "core-plugins.json",
+    "workspace.json",
+    "SyncTrash/7. Retrocompatibilidad de tokens",
+    "7. Retrocompatibilidad de tokens",
+    "5. Pruebas certificación",
+    "6. Pruebas  Facturación",
+    "4. N° comprobante QR",
+    "SyncTrash"
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2af70ddfc1e1072a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb2458f384b23853",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/01- Compra y venta (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01- Compra y venta (individual)"
+            }
+          },
+          {
+            "id": "58a957876c647617",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/05 - Zona Franca (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "05 - Zona Franca (individual)"
+            }
+          },
+          {
+            "id": "794d2d534389a84f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/07 - Seguridad Alimentaria y abastecimiento (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "07 - Seguridad Alimentaria y abastecimiento (individual)"
+            }
+          },
+          {
+            "id": "c013792cddce2bec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/08 - Tasa cero (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "08 - Tasa cero (individual)"
+            }
+          },
+          {
+            "id": "132c244182d4c7ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/11- Sectores eduacaticos (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "11- Sectores eduacaticos (individual)"
+            }
+          },
+          {
+            "id": "d9461150fc5b77ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/13- Servicios basicos (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "13- Servicios basicos (individual)"
+            }
+          },
+          {
+            "id": "fafba6b7399f1cd2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/17 - Hospitales (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "17 - Hospitales (individual)"
+            }
+          },
+          {
+            "id": "ffc23a3ca9ad5779",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/23 - Prevaloradas (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "23 - Prevaloradas (individual)"
+            }
+          },
+          {
+            "id": "0759d11071daabe5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/24 - Ajuste - Nota Crédito Débito (ajuste sector 1,11,17,23).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "24 - Ajuste - Nota Crédito Débito (ajuste sector 1,11,17,23)"
+            }
+          },
+          {
+            "id": "91ee25fc351addf9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/28 - Comercial de exportacion de servicios (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "28 - Comercial de exportacion de servicios (individual)"
+            }
+          },
+          {
+            "id": "70755830a5897a9b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/29 - Ajuste - Nota de conciliación (ajuste sector 13).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "29 - Ajuste - Nota de conciliación (ajuste sector 13)"
+            }
+          },
+          {
+            "id": "d65d85320e451c14",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Pruebas de Carga (Facturacion)/36 - prevalorada sin credito (individual).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "36 - prevalorada sin credito (individual)"
+            }
+          },
+          {
+            "id": "c703ca69cfe3fed9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2. Rediseño admin/ADM - 59 (v).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ADM - 59 (v)"
+            }
+          }
+        ],
+        "currentTab": 12
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 286.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "f34ae018f12fa1f1",
+  "lastOpenFiles": [
+    "2. Rediseño admin/ADM - 57.md",
+    "images/Pasted image 20250804162000.png",
+    "SyncTrash/2. Rediseño admin/ADM - 57  (v) (trashed 2025-08-04 16-20-22).md",
+    "images/Pasted image 20250804161937.png",
+    "Pasted image 20250804161937.png",
+    "SyncTrash/2. Rediseño admin/ADM - 57  (v) (trashed 2025-08-04 16-19-56).md",
+    "SyncTrash/2. Rediseño admin/ADM - 57  (v) (trashed 2025-08-04 16-18-57).md",
+    "SyncTrash/Pruebas de Carga (Facturacion)/36 - prevalorada sin credito (individual) (trashed 2025-08-04 15-21-54).md",
+    "SyncTrash/Pruebas de Carga (Facturacion)/08 - Tasa cero (individual) (trashed 2025-08-04 15-21-25).md",
+    "SyncTrash/Pruebas de Carga (Facturacion)/01- Compra y venta (individual) (trashed 2025-08-04 15-21-24).md",
+    "SyncTrash/Pruebas de Carga (Facturacion)/13- Servicios basicos (individual) (trashed 2025-08-04 15-21-24).md",
+    "SyncTrash/Pruebas de Carga (Facturacion)/01- Compra y venta (individual) (trashed 2025-08-04 15-20-12).md",
+    "SyncTrash/Pruebas de Carga (Facturacion)",
+    "2. Rediseño admin/ADM - 58.md",
+    "2. Rediseño admin/ADM - 54.md",
+    "Pruebas de Carga/Facturacion/50- Hospitales - Clínicas zona franca(individual).md",
+    "Pruebas de Carga/Facturacion/36 - prevalorada sin credito (individual).md",
+    "Pruebas de Carga/Facturacion/29 - Ajuste - Nota de conciliación (ajuste sector 13).md",
+    "Pruebas de Carga/Facturacion/28 - Comercial de exportacion de servicios (individual).md",
+    "Pruebas de Carga/Facturacion/24 - Ajuste - Nota Crédito Débito (ajuste sector 1,11,17,23).md",
+    "Pruebas de Carga/Facturacion/07 - Seguridad Alimentaria y abastecimiento (individual).md",
+    "Pruebas de Carga/Facturacion/01- Compra y venta (individual).md",
+    "Pruebas de Carga/Facturacion/05 - Zona Franca (individual).md",
+    "Pruebas de Carga/Facturacion/08 - Tasa cero (individual).md",
+    "Pruebas de Carga/Facturacion/11- Sectores eduacaticos (individual).md",
+    "Pruebas de Carga/Facturacion/13- Servicios basicos (individual).md",
+    "Pruebas de Carga/Facturacion/17 - Hospitales (individual).md",
+    "Pruebas de Carga/Facturacion/23 - Prevaloradas (individual).md",
+    "50- Hospitales - Clinicas zona franca.md",
+    "Sin título 1.md",
+    "Pruebas de Carga/Facturacion",
+    "Pruebas de Carga/Codigo CPT (Agetic)",
+    "Pruebas de Carga/codigos qr (agetic)",
+    "Pruebas de Carga/Codigos qr (umsa)",
+    "Pruebas de Carga/Codigo CPT (umsa)",
+    "SyncTrash/Codigo CPT (umsa)",
+    "SyncTrash/Codigo CPT (Agetic)",
+    "SyncTrash/Codigos qr (umsa)",
+    "Pruebas de Carga",
+    "images/Pasted image 20250730101140.png",
+    "images/Pasted image 20250730082116.png",
+    "images/Pasted image 20250729161354.png",
+    "images/Pasted image 20250729161114.png",
+    "images/Pasted image 20250729161025.png",
+    "images/Pasted image 20250729160956.png",
+    "images/Pasted image 20250729160917.png"
+  ]
+}

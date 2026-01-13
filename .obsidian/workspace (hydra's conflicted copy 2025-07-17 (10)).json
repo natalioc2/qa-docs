@@ -1,0 +1,216 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "3b6b9246b1370813",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1a1cfeaa8eb9652c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4. N° comprobante QR/HIS-05.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "HIS-05"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 234.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "1a1cfeaa8eb9652c",
+  "lastOpenFiles": [
+    "images/Pasted image 20250717104827.png",
+    "images/Pasted image 20250717104740.png",
+    "Pasted image 20250717104827.png",
+    "Pasted image 20250717104740.png",
+    "images/Pasted image 20250717104618.png",
+    "Pasted image 20250717104618.png",
+    "images/Pasted image 20250717103607.png",
+    "images/Pasted image 20250717103454.png",
+    "Pasted image 20250717103454.png",
+    "images/Pasted image 20250717103213.png",
+    "images/Pasted image 20250717103154.png",
+    "5. Facturacion/compra venta individual.md",
+    "4. N° comprobante QR/HIS-01.md",
+    "4. N° comprobante QR/HIS-02.md",
+    "4. N° comprobante QR/HIS-05.md",
+    "compra venta individual.md",
+    "Sin título.md",
+    "5. Facturacion",
+    "Sin nombre",
+    "4. N° comprobante QR/HIS-06.md",
+    "4. N° comprobante QR/HIS-04.md",
+    "4. N° comprobante QR/HIS-03.md",
+    "3. Módulo reportes/REP - 02.md",
+    "3. Módulo reportes/REP - 01.md",
+    "Indice.md",
+    "2. Rediseño admin/ADM - 65.md",
+    "2. Rediseño admin/ADM - 67.md",
+    "1. Pagos QR/Historia 01.md",
+    "2. Rediseño admin/ADM - 55.md",
+    "2. Rediseño admin/ADM - 56.md",
+    "4. N° comprobante QR",
+    "2. Rediseño admin/ADM - 64.md",
+    "2. Rediseño admin/ADM - 60.md",
+    "3. Módulo reportes/REP - 04      (X).md",
+    "3. Módulo reportes/REP - 04      (X) (hydra's conflicted copy 2025-07-09).md",
+    "2. Rediseño admin/His.md",
+    "2. Rediseño admin/ADM - 57  (X).md",
+    "2. Rediseño admin/Sin título.md",
+    "images/Indice (trashed 2025-07-07 16-26-43).md",
+    "SyncTrash",
+    "2. Rediseño admin",
+    "3. Módulo reportes",
+    "1. Pagos QR",
+    "images",
+    "prueba"
+  ]
+}

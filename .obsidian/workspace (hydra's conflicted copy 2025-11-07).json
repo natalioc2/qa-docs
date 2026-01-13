@@ -1,0 +1,233 @@
+{
+  "main": {
+    "id": "c33325eca8d84a8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "04eda2d59a5967b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "174acf972e5bcdfa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "8. Pruebas_carga/5. facturacion/01- Compra y venta (individual).md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01- Compra y venta (individual)"
+            }
+          },
+          {
+            "id": "af43f276e1ef87bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10. Reportes de Conciliación/Portada.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Portada"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1ec667c543bf62",
+    "type": "split",
+    "children": [
+      {
+        "id": "02a2b45d69c93d45",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f34ae018f12fa1f1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "9e270434738571d4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "5743438ad55a8a54",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 259.5
+  },
+  "right": {
+    "id": "f5cd0cc5e96c6891",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e84f917316de001",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c79872591bf180b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e8c3a82ae5c8c2ec",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "a022279d3308f9a9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "e246f9fd91d10e84",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crear nueva base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "af43f276e1ef87bf",
+  "lastOpenFiles": [
+    "10. Reportes de Conciliación/HIS-3.md",
+    "10. Reportes de Conciliación/HIS-2.md",
+    "10. Reportes de Conciliación/HIS-1.md",
+    "5. Pruebas certificación/Adm-50.md",
+    "10. Reportes de Conciliación/Portada.md",
+    "5. Pruebas certificación/Portada.md",
+    "9. Recapcha/HIS-1.md",
+    "7. Retrocompatibilidad de tokens/Portada.md",
+    "7. Retrocompatibilidad de tokens/Lista de tokens Producción.md",
+    "7. Retrocompatibilidad de tokens/CPT LEGADO.md",
+    "images/Pasted image 20251106101422.png",
+    "images/Pasted image 20251106101508.png",
+    "6. Pruebas  Facturación/01- compra y venta anulacion.md",
+    "8. Pruebas_carga/readme.md",
+    "images/Pasted image 20251106095817.png",
+    "images/Pasted image 20251106095624.png",
+    "images/Pasted image 20251106095411.png",
+    "10. Reportes de Conciliación",
+    "6. Pruebas  Facturación/05- Zona Franca individual.md",
+    "6. Pruebas  Facturación/01-compra y venta multiple.md",
+    "6. Pruebas  Facturación/01- compra y venta reversion.md",
+    "6. Pruebas  Facturación/01- compra y venta contingencia.md",
+    "6. Pruebas  Facturación/07- Seguridad alimentaria individual.md",
+    "6. Pruebas  Facturación/01-compra venta individual.md",
+    "5. Pruebas certificación/Adm-42.md",
+    "5. Pruebas certificación/Adm-41.md",
+    "1. Pagos QR/Historia 01.md",
+    "8. Pruebas_carga/3. qr_agetic/qr  (agetic-client22).md",
+    "5. Pruebas certificación/Adm-40.md",
+    "5. Pruebas certificación/Adm-39.md",
+    "7. Retrocompatibilidad de tokens/Adm-73.md",
+    "7. Retrocompatibilidad de tokens/Adm-72.md",
+    "images/Pasted image 20250930123204.png",
+    "images/Pasted image 20250930123059.png",
+    "9. Recapcha",
+    "images/Pasted image 20250811112439.png",
+    "images/Pasted image 20250811112409.png",
+    "images/Pasted image 20250811112339.png",
+    "8. Pruebas_carga/3. qr_agetic",
+    "8. Pruebas_carga/1. cpt_agetic",
+    "8. Pruebas_carga/2. cpt_umsa",
+    "8. Pruebas_carga/5. facturacion",
+    "8. Pruebas_carga/4. qr_umsa",
+    "SyncTrash/8. Pruebas_carga/cpt_umsa",
+    "SyncTrash/8. Pruebas_carga/qr_umsa",
+    "SyncTrash/8. Pruebas_carga/qr_agetic"
+  ]
+}

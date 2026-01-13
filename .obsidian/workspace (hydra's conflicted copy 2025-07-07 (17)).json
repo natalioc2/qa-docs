@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "4a94546013909412",
+    "type": "split",
+    "children": [
+      {
+        "id": "8b6b4efc25ffe89b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dfae086f8d688cec",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2. Rediseño admin/Historia 02.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Historia 02"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6485fcbdbe40bca1",
+    "type": "split",
+    "children": [
+      {
+        "id": "be394131db9438c4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e6eb5f731d15621",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "2b7c457a55bfe7f7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "e2c258ff1210b0c8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 253.5
+  },
+  "right": {
+    "id": "065575f0dfc45097",
+    "type": "split",
+    "children": [
+      {
+        "id": "e5826fa522de0311",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a984a0bc732563a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "42380c05ff84b1a8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "9ca5977d8d4c75c7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "ddc20d3c33930bef",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2. Rediseño admin/Historia 02.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Historia 02"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "1e6eb5f731d15621",
+  "lastOpenFiles": [
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-17-48).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-16-55).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-16-44).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-16-29).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-16-15).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-15-24).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-15-11).md",
+    "2. Rediseño admin/Historia 05.md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 15-14-11).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-40-36).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-40-10).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-39-12).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-38-59).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-38-47).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-37-50).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-36-48).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-36-36).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-36-12).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-35-45).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-35-20).md",
+    "SyncTrash/2. Rediseño admin/Historia 05 (trashed 2025-07-07 14-24-50).md",
+    "SyncTrash/Indice (trashed 2025-07-07 14-24-09).md",
+    "SyncTrash/Indice (trashed 2025-07-07 14-23-51).md",
+    "SyncTrash/Indice (trashed 2025-07-07 14-23-37).md",
+    "Indice.md",
+    "SyncTrash/Indice (trashed 2025-07-07 14-21-13).md",
+    "images/Pasted image 20250707131056.png",
+    "images/Pasted image 20250707130551.png",
+    "images/Pasted image 20250707130516.png",
+    "images/Pasted image 20250707124512.png",
+    "images/Pasted image 20250707124453.png",
+    "images/Pasted image 20250707123126.png",
+    "images/Pasted image 20250707122802.png",
+    "images/Pasted image 20250707120109.png",
+    "images/Pasted image 20250707115937.png",
+    "Pasted image 20250707115937.png",
+    "SyncTrash/2. Rediseño admin",
+    "SyncTrash/prueba",
+    "SyncTrash",
+    "prueba"
+  ]
+}
